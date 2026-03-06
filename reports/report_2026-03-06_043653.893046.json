@@ -1,0 +1,201 @@
+{
+    "url": "https://www.pos.com.my/",
+    "fetched_at": "2026-03-06 04:36:53.893026",
+    "status_code": 200,
+    "executive_summary": {
+        "overall_security_score": 20,
+        "risk_level": "High",
+        "industry_standard_score": "Low",
+        "issues": [
+            {
+                "name": "XSS",
+                "severity": "High",
+                "color": "orange",
+                "technical_cause": "XSS",
+                "recommendation": "Review and fix",
+                "owasp_category": "Security Misconfiguration",
+                "business_impact": "Significant risk; may cause system compromise or data exposure."
+            },
+            {
+                "name": "Clickjacking",
+                "severity": "Medium",
+                "color": "yellow",
+                "technical_cause": "Clickjacking",
+                "recommendation": "Review and fix",
+                "owasp_category": "Security Misconfiguration",
+                "business_impact": "Moderate risk; could lead to partial data exposure or configuration issues."
+            },
+            {
+                "name": "Sensitive Data Exposure",
+                "severity": "Medium",
+                "color": "yellow",
+                "technical_cause": "Sensitive Data Exposure",
+                "recommendation": "Review and fix",
+                "owasp_category": "Security Misconfiguration",
+                "business_impact": "Moderate risk; could lead to partial data exposure or configuration issues."
+            },
+            {
+                "name": "Sensitive Files Exposure",
+                "severity": "High",
+                "color": "orange",
+                "technical_cause": "Sensitive Files Exposure",
+                "recommendation": "Review and fix",
+                "owasp_category": "Security Misconfiguration",
+                "business_impact": "Significant risk; may cause system compromise or data exposure."
+            },
+            {
+                "name": "robots.txt",
+                "severity": "High",
+                "color": "orange",
+                "technical_cause": "robots.txt",
+                "recommendation": "Review contents of robots.txt to avoid exposing sensitive paths",
+                "owasp_category": "Sensitive Data Exposure",
+                "business_impact": "Significant risk; may cause system compromise or data exposure."
+            }
+        ],
+        "summary_note": "Each issue shows technical cause, risk severity, business impact, and recommended fix."
+    },
+    "overall_security_score": 20,
+    "risk_level": "Unknown",
+    "recommendations": [
+        {
+            "issue": "XSS",
+            "severity": "High",
+            "recommended_fix": "Review and fix",
+            "owasp_category": "Security Misconfiguration"
+        },
+        {
+            "issue": "Clickjacking",
+            "severity": "Medium",
+            "recommended_fix": "Review and fix",
+            "owasp_category": "Security Misconfiguration"
+        },
+        {
+            "issue": "Sensitive Data Exposure",
+            "severity": "Medium",
+            "recommended_fix": "Review and fix",
+            "owasp_category": "Security Misconfiguration"
+        },
+        {
+            "issue": "Sensitive Files Exposure",
+            "severity": "High",
+            "recommended_fix": "Review and fix",
+            "owasp_category": "Security Misconfiguration"
+        }
+    ],
+    "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "ETag": "W/\"36f9c-Z6OK7DQZr/73A5Ov9g9ktXWjklY\"",
+        "X-Akamai-Transformed": "9 31407 0 pmb=mRUM,1",
+        "Content-Encoding": "gzip",
+        "Expires": "Fri, 06 Mar 2026 04:36:53 GMT",
+        "Cache-Control": "max-age=0, no-cache, no-store",
+        "Pragma": "no-cache",
+        "Date": "Fri, 06 Mar 2026 04:36:53 GMT",
+        "Content-Length": "33647",
+        "Connection": "keep-alive",
+        "Vary": "Accept-Encoding",
+        "Server-Timing": "cdn-cache; desc=MISS, edge; dur=21, origin; dur=2295, ak_p; desc=\"1772771811246_3412745871_790367910_231619_17673_7_10_-\";dur=1",
+        "Alt-Svc": "h3=\":443\"; ma=93600",
+        "X-Content-Type-Options": "nosniff",
+        "Strict-Transport-Security": "max-age=31536000 ; includeSubDomains",
+        "Akamai-GRN": "0.8f5e6acb.1772771811.2f1c0ea6"
+    },
+    "cookies": {},
+    "security_analysis": {
+        "Content-Security-Policy": {
+            "present": false,
+            "risk": "High",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "X-Frame-Options": {
+            "present": false,
+            "risk": "Medium",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "X-XSS-Protection": {
+            "present": false,
+            "risk": "Medium",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "Strict-Transport-Security": {
+            "present": true,
+            "risk": "OK",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "X-Content-Type-Options": {
+            "present": true,
+            "risk": "OK",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "Referrer-Policy": {
+            "present": false,
+            "risk": "Low",
+            "owasp_category": "Security Misconfiguration"
+        },
+        "Permissions-Policy": {
+            "present": false,
+            "risk": "Low",
+            "owasp_category": "Security Misconfiguration"
+        }
+    },
+    "tech_stack": {
+        "frontend": "Angular.js (SPA)",
+        "server": "Unknown",
+        "cdn": "Akamai"
+    },
+    "backend_info": {
+        "server": "Unknown",
+        "frameworks_detected": [
+            "Golang (gin)",
+            "Node.js (express)"
+        ],
+        "databases_detected": []
+    },
+    "ssl_info": {
+        "valid": true,
+        "issuer": {
+            "countryName": "US",
+            "organizationName": "DigiCert Inc",
+            "commonName": "DigiCert Global G3 TLS ECC SHA384 2020 CA1"
+        },
+        "error": null
+    },
+    "sensitive_files": {
+        ".env": 403,
+        ".git/config": 403,
+        "robots.txt": 200
+    },
+    "owasp_analysis": {
+        "XSS": {
+            "risk": "High",
+            "header": "Content-Security-Policy"
+        },
+        "Clickjacking": {
+            "risk": "Medium",
+            "header": "X-Frame-Options"
+        },
+        "Sensitive Data Exposure": {
+            "risk": "Medium",
+            "ssl": {
+                "countryName": "US",
+                "organizationName": "DigiCert Inc",
+                "commonName": "DigiCert Global G3 TLS ECC SHA384 2020 CA1"
+            }
+        },
+        "Referrer Leakage": {
+            "risk": "Low",
+            "header": "Referrer-Policy"
+        },
+        "Permissions Policy": {
+            "risk": "Low",
+            "header": "Permissions-Policy"
+        },
+        "Sensitive Files Exposure": {
+            "risk": "High",
+            "files": {
+                "robots.txt": 200
+            }
+        }
+    }
+}
